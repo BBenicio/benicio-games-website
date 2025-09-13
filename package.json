@@ -7,7 +7,7 @@
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "cd .. && firebase deploy --only hosting"
+    "deploy": "bash deploy.sh"
   },
   "dependencies": {
     "react": "19.1.0",
